@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Easy Play — Premium Sweepstakes Platform</title>
+    <link rel="stylesheet" href="css/vault.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="home-page">
+    <div class="stars-bg" aria-hidden="true">
+        <span class="star" style="left:5%;top:12%;animation-delay:0s;"></span>
+        <span class="star" style="left:18%;top:8%;animation-delay:0.8s;"></span>
+        <span class="star" style="left:32%;top:25%;animation-delay:1.6s;"></span>
+        <span class="star" style="left:45%;top:5%;animation-delay:2.4s;"></span>
+        <span class="star" style="left:58%;top:18%;animation-delay:3.2s;"></span>
+        <span class="star" style="left:72%;top:30%;animation-delay:0.4s;"></span>
+        <span class="star" style="left:88%;top:15%;animation-delay:1.2s;"></span>
+        <span class="star" style="left:12%;top:45%;animation-delay:2s;"></span>
+        <span class="star" style="left:25%;top:55%;animation-delay:2.8s;"></span>
+        <span class="star" style="left:40%;top:70%;animation-delay:0.6s;"></span>
+        <span class="star" style="left:55%;top:48%;animation-delay:0.8s;"></span>
+        <span class="star" style="left:70%;top:62%;animation-delay:1.6s;"></span>
+        <span class="star" style="left:85%;top:75%;animation-delay:2.4s;"></span>
+        <span class="star" style="left:8%;top:82%;animation-delay:3.2s;"></span>
+        <span class="star" style="left:35%;top:90%;animation-delay:0.4s;"></span>
+        <span class="star" style="left:62%;top:85%;animation-delay:1.2s;"></span>
+        <span class="star" style="left:92%;top:42%;animation-delay:2s;"></span>
+        <span class="star" style="left:15%;top:35%;animation-delay:2.8s;"></span>
+        <span class="star" style="left:78%;top:12%;animation-delay:0.6s;"></span>
+        <span class="star" style="left:50%;top:38%;animation-delay:0.8s;"></span>
+        <span class="star" style="left:28%;top:68%;animation-delay:1.6s;"></span>
+        <span class="star" style="left:95%;top:58%;animation-delay:2.4s;"></span>
+        <span class="star" style="left:3%;top:60%;animation-delay:3.2s;"></span>
+        <span class="star" style="left:48%;top:22%;animation-delay:0.4s;"></span>
+    </div>
+    <div class="bg-grid"></div>
+    <div class="glow-orb glow-1"></div>
+    <div class="glow-orb glow-2"></div>
+    <div class="glow-orb glow-3"></div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">EASY PLAY</a>
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <nav class="nav-dropdown" id="navDropdown" aria-hidden="true">
+                <a href="player-login.html"><i class="fa-solid fa-ticket"></i> Player Login</a>
+                <a href="register.html" class="btn-register"><i class="fa-solid fa-user-plus"></i> Create Account</a>
+                <a href="agent-login.html"><i class="fa-solid fa-user-tie"></i> Agent Portal</a>
+                <a href="index.html"><i class="fa-solid fa-circle-question"></i> FAQ</a>
+                <a href="index.html"><i class="fa-solid fa-file-lines"></i> Terms & Conditions</a>
+                <a href="index.html"><i class="fa-solid fa-shield-heart"></i> Responsible Gambling</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-video-slider" id="heroVideoSection">
+                <div class="hero-video-wrap">
+                    <video class="hero-video active" data-index="0" muted playsinline autoplay loop>
+                        <source src="assets/games/demo.mp4" type="video/mp4">
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    </video>
+                    <video class="hero-video" data-index="1" muted playsinline loop>
+                        <source src="assets/games/demo2.mp4" type="video/mp4">
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="hero-video-dots">
+                    <button type="button" class="hero-video-dot active" data-index="0" aria-label="Go to video 1"></button>
+                    <button type="button" class="hero-video-dot" data-index="1" aria-label="Go to video 2"></button>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Easy Play</h1>
+                <p class="hero-tagline">Play sweepstakes games for free or with credits. Fair, fun, and secure.</p>
+                <div class="hero-ctas">
+                    <a href="player-login.html" class="cta cta-player">
+                        <i class="fa-solid fa-ticket"></i>
+                        <span>Player Login</span>
+                    </a>
+                    <a href="register.html" class="cta cta-create">
+                        <i class="fa-solid fa-user-plus"></i>
+                        <span>Create Account</span>
+                    </a>
+                    <a href="agent-login.html" class="cta cta-agent">
+                        <i class="fa-solid fa-user-tie"></i>
+                        <span>Agent Portal</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-ticker-wrap">
+            <div class="section-inner">
+                <div class="home-ticker">
+                    <span class="home-ticker-label"><i class="fa-solid fa-bolt"></i> LIVE</span>
+                    <div class="home-ticker-scroll">
+                        <div class="home-ticker-content" id="homeJackpotTicker">
+                            <span class="home-ticker-item"><strong>Player*7x9</strong> won <strong>2,500 credits</strong></span>
+                            <span class="home-ticker-item"><strong>Lucky*4k2</strong> scored <strong>8,100 credits</strong></span>
+                            <span class="home-ticker-item"><strong>Gamer*1m3</strong> hit <strong>1,200 credits</strong></span>
+                            <span class="home-ticker-item"><strong>Win*9p1</strong> claimed <strong>5,800 credits</strong></span>
+                            <span class="home-ticker-item"><strong>Ace*2h8</strong> bagged <strong>3,400 credits</strong></span>
+                            <span class="home-ticker-item"><strong>Star*5t6</strong> nailed <strong>12,000 credits</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-badges">
+            <div class="section-inner">
+                <div class="trust-badges-grid">
+                    <div class="trust-badge"><i class="fa-solid fa-shield-halved"></i><span>Secure</span></div>
+                    <div class="trust-badge"><i class="fa-solid fa-scale-balanced"></i><span>Fair Play</span></div>
+                    <div class="trust-badge"><i class="fa-solid fa-certificate"></i><span>Licensed</span></div>
+                    <div class="trust-badge"><i class="fa-solid fa-lock"></i><span>Protected</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="games-preview">
+            <div class="section-inner">
+                <h2 class="section-title">Popular Sweepstakes</h2>
+                <p class="section-desc">Click any game to try Practice for free, or log in to play with credits.</p>
+                <div class="games-grid">
+                    <a href="game-detail.html?game_id=1" class="game-preview-card">
+                        <img src="assets/games/Jackpot Fire Kirin.png" alt="Jackpot Fire Kirin" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Jackpot Fire Kirin</span>
+                    </a>
+                    <a href="game-detail.html?game_id=2" class="game-preview-card">
+                        <img src="assets/games/Orion Stars.png" alt="Orion Stars" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Orion Stars</span>
+                    </a>
+                    <a href="game-detail.html?game_id=3" class="game-preview-card">
+                        <img src="assets/games/Game Vault.jpg" alt="Game Vault" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Game Vault</span>
+                    </a>
+                    <a href="game-detail.html?game_id=4" class="game-preview-card">
+                        <img src="assets/games/Golden Dragon.png" alt="Golden Dragon" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Golden Dragon</span>
+                    </a>
+                    <a href="game-detail.html?game_id=5" class="game-preview-card">
+                        <img src="assets/games/Golden Treasure.png" alt="Golden Treasure" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Golden Treasure</span>
+                    </a>
+                    <a href="game-detail.html?game_id=6" class="game-preview-card">
+                        <img src="assets/games/Juwa Online.png" alt="Juwa Online" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Juwa Online</span>
+                    </a>
+                    <a href="game-detail.html?game_id=7" class="game-preview-card">
+                        <img src="assets/games/Panda Master.png" alt="Panda Master" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Panda Master</span>
+                    </a>
+                    <a href="game-detail.html?game_id=8" class="game-preview-card">
+                        <img src="assets/games/River Sweeps.png" alt="River Sweeps" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">River Sweeps</span>
+                    </a>
+                    <a href="game-detail.html?game_id=9" class="game-preview-card">
+                        <img src="assets/games/Ultra Panda.png" alt="Ultra Panda" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Ultra Panda</span>
+                    </a>
+                    <a href="game-detail.html?game_id=10" class="game-preview-card">
+                        <img src="assets/games/Blue Dragons.png" alt="Blue Dragons" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Blue Dragons</span>
+                    </a>
+                    <a href="game-detail.html?game_id=11" class="game-preview-card">
+                        <img src="assets/games/E Game.png" alt="E Game" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">E Game</span>
+                    </a>
+                    <a href="game-detail.html?game_id=12" class="game-preview-card">
+                        <img src="assets/games/Glamour Join Online.png" alt="Glamour Join Online" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Glamour Join Online</span>
+                    </a>
+                    <a href="game-detail.html?game_id=13" class="game-preview-card">
+                        <img src="assets/games/Milky Way.png" alt="Milky Way" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Milky Way</span>
+                    </a>
+                    <a href="game-detail.html?game_id=14" class="game-preview-card">
+                        <img src="assets/games/Vblink.png" alt="Vblink" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="game-preview-placeholder" style="display:none"><i class="fa-solid fa-gift"></i></div>
+                        <span class="game-preview-name">Vblink</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="section-inner">
+                <h2 class="section-title">Why Easy Play</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h3>Secure & Fair</h3>
+                        <p>Your data is protected with industry-standard security.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-bolt"></i>
+                        <h3>Quick Redemptions</h3>
+                        <p>Redeem through your agent. Fast processing.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-headset"></i>
+                        <h3>24/7 Support</h3>
+                        <p>Chat via WhatsApp, Telegram, or Messenger anytime.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-cta">
+            <div class="section-inner">
+                <h2 class="section-title">Ready to Participate?</h2>
+                <p class="section-desc">Create your free account and start playing today.</p>
+                <div class="hero-ctas">
+                    <a href="register.html" class="cta cta-create">
+                        <i class="fa-solid fa-user-plus"></i>
+                        <span>Create Account</span>
+                    </a>
+                    <a href="player-login.html" class="cta cta-agent">
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                        <span>Log In</span>
+                    </a>
+                    <a href="agent-login.html" class="cta cta-agent">
+                        <i class="fa-solid fa-user-tie"></i>
+                        <span>Agent Portal</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">EASY PLAY</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">FAQ</a>
+                <a href="agent-login.html">Agent Portal</a>
+                <a href="index.html">Terms & Conditions</a>
+                <a href="index.html">Privacy</a>
+                <a href="index.html">Responsible Gambling</a>
+            </div>
+            <span class="footer-copyright">&copy; 2025 Easy Play</span>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            var ticker = document.getElementById('homeJackpotTicker');
+            if (ticker) ticker.innerHTML += ticker.innerHTML;
+        })();
+        (function() {
+            var toggle = document.getElementById('navToggle');
+            var dropdown = document.getElementById('navDropdown');
+            if (toggle && dropdown) {
+                toggle.addEventListener('click', function() {
+                    var open = dropdown.getAttribute('aria-hidden') === 'false';
+                    dropdown.setAttribute('aria-hidden', open ? 'true' : 'false');
+                    toggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+                    toggle.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
+                });
+                document.addEventListener('click', function(e) {
+                    if (!toggle.contains(e.target) && !dropdown.contains(e.target)) {
+                        dropdown.setAttribute('aria-hidden', 'true');
+                        toggle.setAttribute('aria-expanded', 'false');
+                        toggle.setAttribute('aria-label', 'Open menu');
+                    }
+                });
+            }
+        })();
+        (function() {
+            var videos = document.querySelectorAll('.hero-video');
+            var dots = document.querySelectorAll('.hero-video-dot');
+            if (videos.length < 2) return;
+            function goTo(i) {
+                videos.forEach(function(v, j) {
+                    v.classList.toggle('active', j === i);
+                    if (j === i) { v.currentTime = 0; v.play(); } else { v.pause(); }
+                });
+                dots.forEach(function(d, j) { d.classList.toggle('active', j === i); });
+            }
+            videos.forEach(function(v, i) {
+                v.addEventListener('ended', function() { goTo((i + 1) % videos.length); });
+            });
+            dots.forEach(function(d) {
+                d.addEventListener('click', function() { goTo(parseInt(d.getAttribute('data-index'), 10)); });
+            });
+        })();
+    </script>
+</body>
+</html>

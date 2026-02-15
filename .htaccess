@@ -1,0 +1,15 @@
+# Easy Play — Apache config
+# Cache static assets
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType text/css "access plus 1 week"
+    ExpiresByType application/javascript "access plus 1 week"
+</IfModule>
+
+# Custom error pages (adjust path if needed)
+ErrorDocument 404 /lotus_project/project_black/404.php
+ErrorDocument 500 /lotus_project/project_black/500.php

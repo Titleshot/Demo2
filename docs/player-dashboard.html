@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Player Dashboard — Easy Play</title>
+    <link rel="stylesheet" href="css/vault.css">
+    <link rel="stylesheet" href="css/player-dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars-bg" aria-hidden="true">
+        <span class="star" style="left:5%;top:12%;animation-delay:0s;"></span>
+        <span class="star" style="left:18%;top:8%;animation-delay:0.8s;"></span>
+        <span class="star" style="left:32%;top:25%;animation-delay:1.6s;"></span>
+        <span class="star" style="left:45%;top:5%;animation-delay:2.4s;"></span>
+        <span class="star" style="left:58%;top:18%;animation-delay:3.2s;"></span>
+        <span class="star" style="left:72%;top:30%;animation-delay:0.4s;"></span>
+        <span class="star" style="left:88%;top:15%;animation-delay:1.2s;"></span>
+        <span class="star" style="left:12%;top:45%;animation-delay:2s;"></span>
+        <span class="star" style="left:25%;top:55%;animation-delay:2.8s;"></span>
+        <span class="star" style="left:40%;top:70%;animation-delay:0.6s;"></span>
+        <span class="star" style="left:55%;top:48%;animation-delay:0.8s;"></span>
+        <span class="star" style="left:70%;top:62%;animation-delay:1.6s;"></span>
+        <span class="star" style="left:85%;top:75%;animation-delay:2.4s;"></span>
+        <span class="star" style="left:8%;top:82%;animation-delay:3.2s;"></span>
+        <span class="star" style="left:35%;top:90%;animation-delay:0.4s;"></span>
+        <span class="star" style="left:62%;top:85%;animation-delay:1.2s;"></span>
+        <span class="star" style="left:92%;top:42%;animation-delay:2s;"></span>
+        <span class="star" style="left:15%;top:35%;animation-delay:2.8s;"></span>
+        <span class="star" style="left:78%;top:12%;animation-delay:0.6s;"></span>
+        <span class="star" style="left:50%;top:38%;animation-delay:0.8s;"></span>
+        <span class="star" style="left:28%;top:68%;animation-delay:1.6s;"></span>
+        <span class="star" style="left:95%;top:58%;animation-delay:2.4s;"></span>
+        <span class="star" style="left:3%;top:60%;animation-delay:3.2s;"></span>
+        <span class="star" style="left:48%;top:22%;animation-delay:0.4s;"></span>
+    </div>
+    <div class="bg-grid"></div>
+    <div class="glow-orb"></div>
+    <div class="glow-orb"></div>
+    <div class="glow-orb"></div>
+
+    <header class="header-bar">
+        <a href="index.html" class="logo">EASY PLAY</a>
+        <div class="header-menu-wrap">
+            <button type="button" class="header-menu-btn" id="headerMenuBtn" aria-label="Menu" aria-expanded="false" aria-haspopup="true">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="header-menu-dropdown" id="headerMenuDropdown" aria-hidden="true">
+                <a href="index.html"><i class="fa-solid fa-home"></i> Home</a>
+                <button type="button" class="menu-trigger-contact"><i class="fa-solid fa-headset"></i> Contact Agent</button>
+                <a href="index.html"><i class="fa-solid fa-file-lines"></i> Terms & Conditions</a>
+                <a href="index.html"><i class="fa-solid fa-shield-halved"></i> Privacy</a>
+                <a href="player-login.html" class="menu-item-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="balance-header">
+            <p class="balance-label">Welcome, Demo Player</p>
+            <p class="balance-sublabel">Your Balance</p>
+            <p class="balance-value">1,250.00 <span>Credits</span></p>
+            <div class="balance-actions">
+                <button type="button" class="btn-deposit" id="btnDeposit"><i class="fa-solid fa-wallet"></i> Add Credits</button>
+                <button type="button" class="btn-withdraw" id="btnWithdraw"><i class="fa-solid fa-money-bill-transfer"></i> Cash Out</button>
+            </div>
+        </div>
+
+        <div class="contact-agent-modal" id="contactAgentModal" aria-hidden="true">
+            <div class="contact-agent-backdrop" id="contactAgentBackdrop"></div>
+            <div class="contact-agent-popup">
+                <div class="contact-agent-header">
+                    <h3><i class="fa-solid fa-headset"></i> Contact Agent</h3>
+                    <button type="button" class="contact-agent-close" id="contactAgentClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="contact-agent-body">
+                    <p>Contact your agent to add credits (deposit) or request a withdrawal.</p>
+                    <div class="contact-agent-buttons">
+                        <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="contact-agent-btn contact-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                        <a href="https://t.me/support" target="_blank" rel="noopener" class="contact-agent-btn contact-tg"><i class="fa-brands fa-telegram"></i> Telegram</a>
+                        <a href="https://m.me/support" target="_blank" rel="noopener" class="contact-agent-btn contact-fb"><i class="fa-brands fa-facebook-messenger"></i> Messenger</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ticker-wrap">
+            <span class="ticker-label">LIVE</span>
+            <div class="ticker-content" id="jackpotTicker">
+                <span class="ticker-item"><strong>Player*7x9</strong> won <strong>2,500</strong> credits!</span>
+                <span class="ticker-item"><strong>Lucky*4k2</strong> scored <strong>8,100</strong> credits!</span>
+                <span class="ticker-item"><strong>Gamer*1m3</strong> hit <strong>1,200</strong> credits!</span>
+                <span class="ticker-item"><strong>Win*9p1</strong> claimed <strong>5,800</strong> credits!</span>
+                <span class="ticker-item"><strong>Ace*2h8</strong> bagged <strong>3,400</strong> credits!</span>
+                <span class="ticker-item"><strong>Star*5t6</strong> nailed <strong>12,000</strong> credits!</span>
+            </div>
+        </div>
+
+        <h2 class="section-title">Pick Your Game & Start Playing</h2>
+        <div class="game-grid">
+            <a href="game-detail.html?game_id=1" class="game-card" data-game="Jackpot Fire Kirin">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Jackpot Fire Kirin.png" alt="Jackpot Fire Kirin" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay">
+                        <span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span>
+                    </div>
+                </div>
+                <p class="game-card-name">Jackpot Fire Kirin</p>
+                <span class="live-jackpot-tag">Live Jackpot</span>
+            </a>
+            <a href="game-detail.html?game_id=2" class="game-card" data-game="Orion Stars">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Orion Stars.png" alt="Orion Stars" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Orion Stars</p>
+            </a>
+            <a href="game-detail.html?game_id=3" class="game-card" data-game="Game Vault">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Game Vault.jpg" alt="Game Vault" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Game Vault</p>
+            </a>
+            <a href="game-detail.html?game_id=4" class="game-card" data-game="Golden Dragon">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Golden Dragon.png" alt="Golden Dragon" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Golden Dragon</p>
+            </a>
+            <a href="game-detail.html?game_id=5" class="game-card" data-game="Golden Treasure">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Golden Treasure.png" alt="Golden Treasure" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Golden Treasure</p>
+            </a>
+            <a href="game-detail.html?game_id=6" class="game-card" data-game="Juwa Online">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Juwa Online.png" alt="Juwa Online" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Juwa Online</p>
+            </a>
+            <a href="game-detail.html?game_id=7" class="game-card" data-game="Panda Master">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Panda Master.png" alt="Panda Master" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Panda Master</p>
+            </a>
+            <a href="game-detail.html?game_id=8" class="game-card" data-game="River Sweeps">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/River Sweeps.png" alt="River Sweeps" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">River Sweeps</p>
+            </a>
+            <a href="game-detail.html?game_id=9" class="game-card" data-game="Ultra Panda">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Ultra Panda.png" alt="Ultra Panda" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Ultra Panda</p>
+            </a>
+            <a href="game-detail.html?game_id=10" class="game-card" data-game="Blue Dragons">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Blue Dragons.png" alt="Blue Dragons" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Blue Dragons</p>
+            </a>
+            <a href="game-detail.html?game_id=11" class="game-card" data-game="E Game">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/E Game.png" alt="E Game" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">E Game</p>
+            </a>
+            <a href="game-detail.html?game_id=12" class="game-card" data-game="Glamour Join Online">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Glamour Join Online.png" alt="Glamour Join Online" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Glamour Join Online</p>
+            </a>
+            <a href="game-detail.html?game_id=13" class="game-card" data-game="Milky Way">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Milky Way.png" alt="Milky Way" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Milky Way</p>
+            </a>
+            <a href="game-detail.html?game_id=14" class="game-card" data-game="Vblink">
+                <div class="game-thumb-wrap">
+                    <img src="assets/games/Vblink.png" alt="Vblink" class="game-thumb" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop'">
+                    <div class="game-overlay"><span class="play-now-btn"><i class="fa-solid fa-play fa-icon"></i>Play Now</span></div>
+                </div>
+                <p class="game-card-name">Vblink</p>
+            </a>
+        </div>
+    </div>
+
+    <footer class="player-footer">
+        <div class="player-footer-inner">
+            <a href="index.html">Terms & Conditions</a>
+            <span class="footer-sep">·</span>
+            <a href="index.html">Privacy</a>
+            <span class="footer-sep">·</span>
+            <span>&copy; 2025 Easy Play</span>
+        </div>
+    </footer>
+
+    <div class="contact-fab">
+        <div class="contact-fab-dropdown" id="contactFabDropdown" aria-hidden="true">
+            <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="fab-link fab-whatsapp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://t.me/support" target="_blank" rel="noopener" class="fab-link fab-telegram" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+            <a href="https://m.me/support" target="_blank" rel="noopener" class="fab-link fab-messenger" title="Messenger"><i class="fa-brands fa-facebook-messenger"></i></a>
+        </div>
+        <button type="button" class="contact-fab-btn" id="contactFabBtn" aria-label="Contact" aria-expanded="false"><i class="fa-solid fa-comments"></i></button>
+    </div>
+
+    <script>
+        var ticker = document.getElementById('jackpotTicker');
+        if (ticker) ticker.innerHTML += ticker.innerHTML;
+
+        (function() {
+            var modal = document.getElementById('contactAgentModal');
+            var btnDeposit = document.getElementById('btnDeposit');
+            var btnWithdraw = document.getElementById('btnWithdraw');
+            var btnClose = document.getElementById('contactAgentClose');
+            var backdrop = document.getElementById('contactAgentBackdrop');
+            function openModal() { if (modal) modal.setAttribute('aria-hidden', 'false'); }
+            function closeModal() { if (modal) modal.setAttribute('aria-hidden', 'true'); }
+            if (btnDeposit) btnDeposit.onclick = openModal;
+            if (btnWithdraw) btnWithdraw.onclick = openModal;
+            if (btnClose) btnClose.onclick = closeModal;
+            if (backdrop) backdrop.onclick = closeModal;
+        })();
+
+        (function() {
+            var headerMenuBtn = document.getElementById('headerMenuBtn');
+            var headerMenuDropdown = document.getElementById('headerMenuDropdown');
+            var menuWrap = headerMenuBtn && headerMenuBtn.closest('.header-menu-wrap');
+            if (headerMenuBtn && headerMenuDropdown) {
+                headerMenuBtn.onclick = function(e) {
+                    e.stopPropagation();
+                    var open = headerMenuDropdown.getAttribute('aria-hidden') === 'false';
+                    headerMenuDropdown.setAttribute('aria-hidden', open ? 'true' : 'false');
+                    headerMenuBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+                };
+                document.addEventListener('click', function(e) {
+                    if (menuWrap && !menuWrap.contains(e.target)) {
+                        headerMenuDropdown.setAttribute('aria-hidden', 'true');
+                        headerMenuBtn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            }
+            var menuContact = document.querySelector('.menu-trigger-contact');
+            if (menuContact) {
+                menuContact.onclick = function() {
+                    if (headerMenuDropdown) headerMenuDropdown.setAttribute('aria-hidden', 'true');
+                    if (headerMenuBtn) headerMenuBtn.setAttribute('aria-expanded', 'false');
+                    var modal = document.getElementById('contactAgentModal');
+                    if (modal) modal.setAttribute('aria-hidden', 'false');
+                };
+            }
+        })();
+
+        (function() {
+            var fabBtn = document.getElementById('contactFabBtn');
+            var fabDropdown = document.getElementById('contactFabDropdown');
+            var contactFab = fabBtn && fabBtn.closest('.contact-fab');
+            if (fabBtn && fabDropdown) {
+                fabBtn.onclick = function(e) {
+                    e.stopPropagation();
+                    var open = fabDropdown.getAttribute('aria-hidden') === 'false';
+                    fabDropdown.setAttribute('aria-hidden', open ? 'true' : 'false');
+                    fabBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+                };
+                document.addEventListener('click', function(e) {
+                    if (contactFab && !contactFab.contains(e.target)) {
+                        fabDropdown.setAttribute('aria-hidden', 'true');
+                        fabBtn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
